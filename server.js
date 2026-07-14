@@ -25,7 +25,7 @@ app.get('/health', (req, res) => {
 });
 
 // API Routes
-//app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/auth', require('./routes/authRoutes'));
 
 // Serve Swagger UI from public folder with cache control
 app.get('/api-docs', (req, res) => {
@@ -91,7 +91,7 @@ app.listen(PORT, () => {
     console.log(`💡 Health: http://localhost:${PORT}/health`);
     console.log(`🔐 Auth API: http://localhost:${PORT}/api/auth`);
     console.log('='.repeat(60));
-    console.log('\n📝 Available Auth Endpoints:');
+    console.log('\\n📝 Available Auth Endpoints:');
     console.log('   POST   /api/auth/signup');
     console.log('   POST   /api/auth/login/email');
     console.log('   POST   /api/auth/login/phone/send-otp');
@@ -101,10 +101,10 @@ app.listen(PORT, () => {
     console.log('   POST   /api/auth/refresh');
     console.log('   POST   /api/auth/logout (protected)');
     console.log('   POST   /api/auth/logout-all (protected)');
-    console.log('\n💡 To regenerate Swagger documentation:');
+    console.log('\\n💡 To regenerate Swagger documentation:');
     console.log('   npm run swagger:generate');
     console.log('   Then click the refresh button in Swagger UI');
-    console.log('\n💡 To watch for changes and auto-generate:');
+    console.log('\\n💡 To watch for changes and auto-generate:');
     console.log('   npm run swagger:watch');
 });
 
